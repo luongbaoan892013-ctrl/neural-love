@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Neural Confession 5.0</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="canvas-container"></div>
+
+    <div class="glass-overlay" id="overlay">
+        <div class="content">
+            <h1 id="title">Hệ thống đang phân tích...</h1>
+            <p id="confession-text"></p>
+            <div id="btn-group">
+                <button onclick="startConfession()" id="mainBtn">Giải mã dữ liệu</button>
+            </div>
+        </div>
+    </div>
+
+    <audio id="bgMusic" src="nhac-chill-tiktok.mp3" loop></audio>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
